@@ -1,0 +1,24 @@
+2026-02-13 09:12:32,092 - INFO - Placing MARKET BUY order for BTCUSDT - Qty: 0.001
+2026-02-13 09:12:36,209 - ERROR - MARKET ORDER FAILED: 401 - Invalid API-key, IP, or permissions for action
+2026-02-13 09:18:09,727 - INFO - Placing MARKET BUY order for BTCUSDT - Qty: 0.001
+2026-02-13 09:18:12,331 - ERROR - MARKET ORDER FAILED: 401 - Invalid API-key, IP, or permissions for action
+2026-02-13 09:18:31,439 - INFO - Placing MARKET BUY order for BTCUSDT - Qty: 0.001
+2026-02-13 09:18:33,266 - ERROR - MARKET ORDER FAILED: 401 - Invalid API-key, IP, or permissions for action
+2026-02-13 09:18:48,090 - INFO - Placing MARKET BUY order for BTCUSDT - Qty: 0.001
+2026-02-13 09:18:49,232 - ERROR - MARKET ORDER FAILED: 401 - Invalid API-key, IP, or permissions for action
+2026-02-13 09:19:04,279 - INFO - Placing MARKET BUY order for BTCUSDT - Qty: 0.001
+2026-02-13 09:19:05,582 - ERROR - MARKET ORDER FAILED: 401 - Invalid API-key, IP, or permissions for action
+2026-02-13 09:24:48,089 - INFO - Placing MARKET BUY order for BTCUSDT - Qty: 0.001
+2026-02-13 09:24:52,295 - ERROR - MARKET ORDER FAILED: 401 - Invalid API-key, IP, or permissions for action
+2026-02-13 09:44:56,202 - INFO - Placing MARKET BUY order for BTCUSDT - Qty: 0.001
+2026-02-13 09:45:01,087 - ERROR - MARKET ORDER FAILED: 400 - Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-13 09:45:04,036 - INFO - Placing LIMIT SELL order for BTCUSDT - Qty: 0.001 at Price: 60000.0
+2026-02-13 09:45:05,327 - ERROR - LIMIT ORDER FAILED: 400 - Limit price can't be lower than 63158.61.
+2026-02-13 09:45:19,843 - INFO - Placing MARKET BUY order for BTCUSDT - Qty: 0.005
+2026-02-13 09:45:20,678 - INFO - MARKET ORDER SUCCESS: {'orderId': 12232746168, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJfc230ccf80236a8decabbe', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.005', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1770956120843}
+2026-02-13 09:50:18,271 - INFO - Placing MARKET BUY order for BTCUSDT - Qty: 0.001
+2026-02-13 09:50:20,566 - ERROR - MARKET ORDER FAILED: 400 - Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-13 09:50:46,781 - INFO - Placing MARKET BUY order for BTCUSDT - Qty: 0.005
+2026-02-13 09:50:47,789 - INFO - MARKET ORDER SUCCESS: {'orderId': 12232847951, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJfe7ee1fe907e9ba0eded5e', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.005', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1770956447907}
+2026-02-13 09:50:51,151 - INFO - Placing LIMIT SELL order for BTCUSDT - Qty: 0.005 at Price: 80000.0
+2026-02-13 09:50:52,012 - INFO - LIMIT ORDER SUCCESS: {'orderId': 12232849683, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ571417a0af2b0e8ecce549', 'price': '80000.00', 'avgPrice': '0.00', 'origQty': '0.005', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1770956452103}
